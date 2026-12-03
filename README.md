@@ -7,7 +7,7 @@
 
 <h1>B. Analisis Perlindungan HAKI Produk</h1>
 <h2>Hak Cipta (Copyright):</h2>
-<li>Objek Yang Dilindungi: Kode Sumber (Source Code) CSS untuk antarmuka pengguna, HTML untuk struktur, dan JavaScrip untuk interaksi. Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Canva (file
+<li>Objek Yang Dilindungi: Kode Sumber (Source Code) CSS untuk antarmuka pengguna, HTML untuk struktur, dan JavaScript untuk interaksi. Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Canva (file
 layout, skema warna, dan ikon kustom). Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk kasir.</li>
 <li>Pernyataan Hak Cipta: Hak Cipta © 2026 oleh Muhammad Deni Nurohim. Seluruh
 hak dilindungi undang-undang.</li>
